@@ -3,58 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cool Website</title>
+    <title>Bee World</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
+        html, body {
             margin: 0;
             padding: 0;
-            background: linear-gradient(135deg, #ff7eb3, #ff758c);
-            color: #fff;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #121212, #1e1e1e);
+            color: #d1d1d1;
+            overflow-x: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(90deg, #2c2c2c, #3a3a3a);
+            color: #f1c40f;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin: 5px 0 0;
+        }
+
+        .container {
+            padding: 20px;
+            text-align: center;
+            flex: 1;
+        }
+
+        .card {
+            display: inline-block;
+            background: #1e1e1e;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            color: #d1d1d1;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
             text-align: center;
         }
-        header {
-            padding: 20px;
-            background: rgba(0, 0, 0, 0.5);
+
+        .card:hover {
+            transform: scale(1.05);
         }
-        header h1 {
-            margin: 0;
-            font-size: 3rem;
+
+        .card img {
+            width: 100px;
+           
+            margin-bottom: 15px;
         }
-        main {
-            padding: 50px 20px;
+
+        .card h2 {
+            margin: 0 0 10px;
         }
-        main h2 {
-            font-size: 2rem;
-            margin-bottom: 20px;
-        }
-        main p {
-            font-size: 1.2rem;
-            line-height: 1.6;
-        }
+
         footer {
+            text-align: center;
             padding: 10px;
-            background: rgba(0, 0, 0, 0.5);
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-        }
-        footer p {
-            margin: 0;
+            background: #111;
+            color: #fff;
             font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #f1c40f;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Welcome to My Cool Website</h1>
+        <h1>Welcome to Bee World</h1>
+        <p>Discover the beauty and importance of bees</p>
     </header>
-    <main>
-        <h2>About This Site</h2>
-        <p>This is a simple yet cool website created with HTML and CSS. Feel free to explore and enjoy the design!</p>
-    </main>
+    <div class="container">
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/809/809154.png" alt="Bee Image 1">
+            <h2>Why Bees Matter</h2>
+            <p>Bees are essential for pollination, which helps plants grow and produce food. They are vital for biodiversity and the ecosystem.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1971/1971350.png" alt="Bee Image 2">
+            <h2>How to Help Bees</h2>
+            <p>Plant flowers, avoid pesticides, and support local beekeepers to help protect these amazing creatures.</p>
+        </div>
+    </div>
     <footer>
-        <p>&copy; 2023 Cool Website. All rights reserved.</p>
+        <p>Made with ❤️ for bees. Learn more at <a href="https://www.savebees.org" target="_blank">SaveBees.org</a></p>
     </footer>
 </body>
 </html>
